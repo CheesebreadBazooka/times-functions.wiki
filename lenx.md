@@ -7,7 +7,7 @@ def lenx(x , y , z , e):
   yl = len(y)
   zl = len(z)
   res = xl * yl - zl
-  no = "nope/n" * e
+  no = "nope\n" * e
   if xl == yl / zl:
     print(res)
   else:
@@ -15,3 +15,4 @@ def lenx(x , y , z , e):
 ```
 ## what does:
 ### [does this:](https://github.com/pedrowd/times-functions/wiki/u)
+### [does this: (fake)](https://github.com/pedrowd/times-functions/wiki/u)
