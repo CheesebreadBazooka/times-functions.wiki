@@ -14,5 +14,5 @@ def lenx(x , y , z , e):
     print(no)
 ```
 ## what does:
-### [does this:](https://github.com/pedrowd/times-functions/wiki/u)
+### [does this:](https://github.com/pedrowd/times-functions/wiki/readNOT)
 ### [does this: (fake)](https://github.com/pedrowd/times-functions/wiki/u)
