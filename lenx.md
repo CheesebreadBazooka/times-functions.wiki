@@ -1,7 +1,7 @@
 # lenx
-### a cool and good function! **(not _that_ good... 👎🏼👍🏼 )**
+###### a cool and good function! **(not _that_ good... 👎🏼👍🏼 )**
 ## how was made:
-´´´python
+```python
 def lenx(x , y , z , e):
   xl = len(x)
   yl = len(y)
@@ -12,4 +12,6 @@ def lenx(x , y , z , e):
     print(res)
   else:
     print(no)
-´´´
+```
+## what does:
+### 
